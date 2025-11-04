@@ -1,0 +1,42 @@
+{
+  "name": "investment-management-system",
+  "version": "1.0.0",
+  "description": "A complete Node.js and MongoDB backend for investment management system",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-deprecation server.js",
+    "dev": "nodemon --no-deprecation server.js",
+    "test": "node --no-deprecation --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "investment",
+    "management",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "express-validator": "^6.15.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.30.1",
+    "mongoose": "^7.6.8",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.3",
+    "supertest": "^6.3.4"
+  }
+}
